@@ -19,6 +19,11 @@ repos:
         files: ^backend/
       - id: ruff-format
         files: ^backend/
+  - repo: https://github.com/antonbabenko/pre-commit-terraform
+    rev: v1.83.4
+    hooks:
+      - id: terraform_fmt
+        files: ^infra/
   - repo: https://github.com/gitleaks/gitleaks
     rev: v8.16.1
     hooks:
